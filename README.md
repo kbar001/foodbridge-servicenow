@@ -115,7 +115,7 @@ I was the **UI/UX Lead and a Developer** on the team. I built:
   - **Automation:** auto-match a recipient, create the delivery task once a donation is matched, cancel the delivery if a donation is cancelled, keep the donation's status in sync with the delivery, and stamp when an escalation is resolved
   - **Access and protection:** donors and recipients only see their own records, only coordinators can delete, and closed donations can't be reopened
 
-My background is in healthcare compliance and cybersecurity GRC, so I built those access and protection rules with a "who should see what" mindset.
+My background is in healthcare compliance and GRC, so I built those access and protection rules with a "who should see what" mindset.
 
 ---
 
